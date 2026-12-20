@@ -10,21 +10,21 @@
 </p>
 
 <p align="center">
-  <a href="#introduction"><img src="./assets/nav/nav-00.svg" height="34" alt="00 Intro"></a>
-  <a href="#featured-projects"><img src="./assets/nav/nav-01.svg" height="34" alt="01 Projects"></a>
-  <a href="#technology-stack"><img src="./assets/nav/nav-02.svg" height="34" alt="02 Stack"></a>
-  <a href="#architecture"><img src="./assets/nav/nav-03.svg" height="34" alt="03 Architecture"></a>
-  <a href="#honors-education"><img src="./assets/nav/nav-04.svg" height="34" alt="04 Journey"></a>
-  <a href="#github-activity"><img src="./assets/nav/nav-05.svg" height="34" alt="05 Activity"></a>
-  <a href="#contact"><img src="./assets/nav/nav-06.svg" height="34" alt="06 Contact"></a>
+  <a href="#introduction"><img src="./assets/nav/nav-00.svg" height="30" alt="00 Intro"></a>
+  <a href="#featured-projects"><img src="./assets/nav/nav-01.svg" height="30" alt="01 Projects"></a>
+  <a href="#technology-stack"><img src="./assets/nav/nav-02.svg" height="30" alt="02 Stack"></a>
+  <a href="#architecture"><img src="./assets/nav/nav-03.svg" height="30" alt="03 Architecture"></a>
+  <a href="#honors-education"><img src="./assets/nav/nav-04.svg" height="30" alt="04 Journey"></a>
+  <a href="#github-activity"><img src="./assets/nav/nav-05.svg" height="30" alt="05 Activity"></a>
+  <a href="#contact"><img src="./assets/nav/nav-06.svg" height="30" alt="06 Contact"></a>
 </p>
 
 <p align="center">
-  <a href="https://thetnaingoo2004.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-0D1526?style=flat-square&logo=googlechrome&logoColor=38BDF8" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/thet-naing-oo-7393ba28a"><img src="https://img.shields.io/badge/LinkedIn-0D1526?style=flat-square&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"></a>
-  <a href="mailto:thetnaingoo1224@gmail.com"><img src="https://img.shields.io/badge/Email-thetnaingoo1224%40gmail.com-0D1526?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email"></a>
-  <a href="https://x.com/ThetNai29242920"><img src="https://img.shields.io/badge/X-%40ThetNai29242920-0D1526?style=flat-square&logo=x&logoColor=white" alt="X"></a>
-  <img src="https://komarev.com/ghpvc/?username=ThetNaingOo2004&label=PROFILE+VIEWS&color=10B981&style=flat-square" alt="Profile views">
+  <a href="https://thetnaingoo2004.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit_Site-38BDF8?style=flat-square&logo=googlechrome&logoColor=white&labelColor=0F172A" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/thet-naing-oo-7393ba28a"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white&labelColor=0F172A" alt="LinkedIn"></a>
+  <a href="mailto:thetnaingoo1224@gmail.com"><img src="https://img.shields.io/badge/Email-thetnaingoo1224%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white&labelColor=0F172A" alt="Email"></a>
+  <a href="https://x.com/ThetNai29242920"><img src="https://img.shields.io/badge/X-%40ThetNai29242920-6366F1?style=flat-square&logo=x&logoColor=white&labelColor=0F172A" alt="X"></a>
+  <img src="https://komarev.com/ghpvc/?username=ThetNaingOo2004&label=PROFILE+VIEWS&color=10B981&labelColor=0F172A&style=flat-square" alt="Profile views">
 </p>
 
 <br>
@@ -305,16 +305,13 @@ flowchart LR
 <br>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ThetNaingOo2004&show_icons=true&bg_color=0D1526&title_color=38BDF8&text_color=CBD5E1&icon_color=10B981&border_color=1E293B&border_radius=14&rank_icon=github" width="49%" alt="Thet Naing Oo GitHub stats">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ThetNaingOo2004&layout=compact&langs_count=6&exclude_repo=ThetNaingOo2004,Text_To_Speech_py,simple-Portfolio-Html-Css,html-css&bg_color=0D1526&title_color=38BDF8&text_color=CBD5E1&border_color=1E293B&border_radius=14" width="49%" alt="Most used languages">
+  <img src="https://github-readme-stats.vercel.app/api?username=ThetNaingOo2004&show_icons=true&bg_color=0D1526&title_color=38BDF8&text_color=CBD5E1&icon_color=10B981&border_color=1E293B&border_radius=14&rank_icon=github" height="175" alt="Thet Naing Oo GitHub stats">
+  &nbsp;
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ThetNaingOo2004&layout=compact&langs_count=6&exclude_repo=ThetNaingOo2004,Text_To_Speech_py,simple-Portfolio-Html-Css,html-css&bg_color=0D1526&title_color=38BDF8&text_color=CBD5E1&border_color=1E293B&border_radius=14" height="175" alt="Most used languages">
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=ThetNaingOo2004&background=0D1526&border=1E293B&stroke=1E293B&ring=38BDF8&fire=10B981&currStreakLabel=38BDF8&sideLabels=CBD5E1&currStreakNum=F1F5F9&sideNums=F1F5F9&dates=64748B&border_radius=14" width="100%" alt="Contribution streak">
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ThetNaingOo2004&bg_color=0D1526&color=CBD5E1&line=38BDF8&point=10B981&area=true&area_color=6366F1&hide_border=false&radius=14" width="100%" alt="Contribution activity graph">
 </p>
 
 <br>
@@ -329,11 +326,11 @@ flowchart LR
 <p align="center"><b>Building something practical or looking for a curious, fast-shipping engineer? Let's connect.</b></p>
 
 <p align="center">
-  <a href="mailto:thetnaingoo1224@gmail.com"><img src="https://img.shields.io/badge/Email-10B981?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://www.linkedin.com/in/thet-naing-oo-7393ba28a"><img src="https://img.shields.io/badge/LinkedIn-0D1526?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"></a>
-  <a href="https://thetnaingoo2004.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-0D1526?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Portfolio"></a>
-  <a href="https://x.com/ThetNai29242920"><img src="https://img.shields.io/badge/X-0D1526?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
-  <a href="https://github.com/ThetNaingOo2004?tab=repositories"><img src="https://img.shields.io/badge/All_Repositories-0D1526?style=for-the-badge&logo=github&logoColor=white" alt="All Repositories"></a>
+  <a href="mailto:thetnaingoo1224@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-10B981?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0F172A" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/thet-naing-oo-7393ba28a"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0F172A" alt="LinkedIn"></a>
+  <a href="https://thetnaingoo2004.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit_Site-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0F172A" alt="Portfolio"></a>
+  <a href="https://x.com/ThetNai29242920"><img src="https://img.shields.io/badge/X-Follow-6366F1?style=for-the-badge&logo=x&logoColor=white&labelColor=0F172A" alt="X"></a>
+  <a href="https://github.com/ThetNaingOo2004?tab=repositories"><img src="https://img.shields.io/badge/GitHub-All_Repos-1E293B?style=for-the-badge&logo=github&logoColor=white&labelColor=0F172A" alt="All Repositories"></a>
 </p>
 
 <br>
