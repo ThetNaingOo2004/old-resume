@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,55:1E3A5F,100:0284C7&height=210&section=header&text=Thet%20Naing%20Oo&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Python%20%26%20TypeScript%20%7C%20KBU%20Hackathon%202026%20Winner&descSize=15&descAlignY=58&descColor=E2E8F0" width="100%" alt="Thet Naing Oo Header Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,55:1E3A5F,100:0284C7&height=200&section=header&text=Thet%20Naing%20Oo&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Python%20%2B%20TypeScript%20%7C%20KBU%20Hackathon%202026%20Winner&descSize=16&descAlignY=58" width="100%" alt="Thet Naing Oo Header Banner" />
 
 <br />
 
